@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TiTiAdNode</string>
+    <string name="elevator_up">上行</string>
+    <string name="elevator_down">下行</string>
+    <string name="elevator_stop_running">暂停</string>
+    <string name="presentation_page">当前是副屏页面</string>
+    <string name="password">密&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;码:&#160;</string>
+    <string name="dev_serial_number">设备编号:&#160;</string>
+    <string name="user_name">用&#8194;&#160;户&#8194;&#160;名:&#160;</string>
+    <string name="get_adhost_config_hint">已成功关联%1$1d大厅台广告机配置信息，应用即将重启</string>
+</resources>

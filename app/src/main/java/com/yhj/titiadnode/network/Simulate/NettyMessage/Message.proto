@@ -1,0 +1,11 @@
+syntax = "proto3";
+option java_package = "com.rb.server.NettyMessage";
+option java_outer_classname = "MessageProto";
+message Message {
+  string groupId = 1;
+  string clientId=2;
+  string sign = 3;
+  bytes body=4;
+  int32 type = 5;
+  int32 apptype = 6;
+}
